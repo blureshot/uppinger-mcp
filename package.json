@@ -1,0 +1,33 @@
+{
+  "name": "uppinger-mcp",
+  "version": "1.0.0",
+  "description": "Uppinger: check if a URL is up, inspect SSL certificates and TCP ports, and manage uptime monitors. MCP stdio bridge.",
+  "mcpName": "com.uppinger/uptime-ssl-monitor",
+  "bin": {
+    "uppinger-mcp": "bin/uppinger-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "uptime",
+    "monitoring",
+    "ssl",
+    "certificate",
+    "status",
+    "website-monitor",
+    "uppinger"
+  ],
+  "homepage": "https://uppinger.com/docs/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/uppinger-mcp.git"
+  },
+  "license": "MIT"
+}

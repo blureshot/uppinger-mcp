@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.uppinger/uptime-ssl-monitor",
+  "title": "Uppinger Uptime and SSL Monitor",
+  "description": "Check if a URL is up, inspect SSL certificates and TCP ports, manage uptime monitors with alerts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://uppinger.com/docs/api/",
+  "icons": [
+    {
+      "src": "https://uppinger.com/static/theme/images/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uppinger.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <Uppinger API key>. Without it the free tools work with a daily limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/uppinger-mcp",
+    "source": "github"
+  }
+}
