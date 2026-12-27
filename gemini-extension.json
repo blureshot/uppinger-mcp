@@ -1,0 +1,10 @@
+{
+  "name": "uppinger",
+  "description": "Uppinger: check if a URL is up, inspect SSL certificates and TCP ports, and manage uptime monitors.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "uppinger": {
+      "httpUrl": "https://uppinger.com/mcp"
+    }
+  }
+}
