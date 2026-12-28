@@ -1,5 +1,7 @@
 # Uppinger MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blureshot-uppinger-mcp-429d4b63/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blureshot-uppinger-mcp-429d4b63)
+
 [Uppinger](https://uppinger.com/?utm_source=github&utm_medium=readme&utm_campaign=uppinger-mcp) monitors websites, SSL certificates, TCP ports and hosts from France and sends alerts by email, Telegram, Slack, Discord or webhook. The MCP server runs one-off checks without a key and manages monitors with a Pro pass key.
 
 - **Remote endpoint (Streamable HTTP):** `https://uppinger.com/mcp`
